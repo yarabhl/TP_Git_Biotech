@@ -1,0 +1,6 @@
+Git est un outil de gestion de versions qui permet de suivre les modifications des fichiers.
+Il facilite la sauvegarde et l'organisation des différentes versions d'un projet.
+GitHub permet de stocker les dépôts Git en ligne et de partager les projets.
+Dans ce TP, j'ai appris à créer un dépôt GitHub et à le cloner dans Google Colab.
+J'ai appris à ajouter un fichier, à effectuer un commit et à pousser les modifications vers GitHub.
+J'ai également découvert la création et l'utilisation des branches.
